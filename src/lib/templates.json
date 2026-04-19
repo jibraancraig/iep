@@ -1,0 +1,128 @@
+{
+  "reading": {
+    "comprehension": {
+      "annualGoal": "Given grade-level text, the student will demonstrate reading comprehension by answering questions (e.g., main idea, details, inference) with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will answer comprehension questions with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will answer comprehension questions with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will answer comprehension questions with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child's understanding of what they read. We will work toward answering questions about stories and passages with {{target}}% accuracy by the end of the year (starting from {{baseline}}%). Progress is checked {{progressFreq}}."
+    },
+    "decoding": {
+      "annualGoal": "Given grade-level words and/or passages, the student will decode accurately at {{target}}% as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will decode words/passages with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will decode words/passages with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will decode words/passages with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child's ability to sound out and read words correctly. We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "fluency": {
+      "annualGoal": "Given grade-level text, the student will read with sufficient accuracy ({{target}}% of words correct) as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will read with {{obj1}}% word-level accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will read with {{obj2}}% word-level accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will read with {{target}}% word-level accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child reading words correctly and smoothly. We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "vocabulary": {
+      "annualGoal": "Given grade-level vocabulary instruction and text, the student will demonstrate knowledge of target words (definition, use in context) with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will demonstrate vocabulary knowledge with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will demonstrate vocabulary knowledge with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will demonstrate vocabulary knowledge with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child learning and using new words from their reading. We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    }
+  },
+  "math": {
+    "calculation": {
+      "annualGoal": "Given grade-level computation tasks, the student will solve problems with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will complete calculation tasks with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will complete calculation tasks with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will complete calculation tasks with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child's accuracy when doing math computation (e.g., adding, subtracting). We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "word-problems": {
+      "annualGoal": "Given grade-level word problems, the student will solve them with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will solve word problems with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will solve word problems with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will solve word problems with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child solving math story problems. We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "number-sense": {
+      "annualGoal": "Given grade-level tasks (e.g., comparing, ordering, place value), the student will demonstrate number sense with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will complete number sense tasks with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will complete number sense tasks with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will complete number sense tasks with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child's understanding of numbers (comparing, ordering, place value). We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "math-facts": {
+      "annualGoal": "Given grade-level math fact probes, the student will respond with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will complete math fact probes with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will complete math fact probes with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will complete math fact probes with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child's speed and accuracy with basic math facts (e.g., addition/subtraction). We will work toward {{target}}% accuracy (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    }
+  },
+  "behavior": {
+    "task-initiation": {
+      "annualGoal": "Given a directive to begin a task, the student will initiate within the expected time (e.g., within 1–2 minutes) with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will initiate assigned tasks within the expected time with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will initiate assigned tasks within the expected time with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will initiate assigned tasks within the expected time with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child starting their work when asked, without excessive delay. We will work toward {{target}}% of the time (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "on-task": {
+      "annualGoal": "Given an assigned task or activity, the student will remain on task (eyes on work, following directions) with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will remain on task with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will remain on task with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will remain on task with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child staying focused on their work during the given time. We will work toward {{target}}% of the time (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "transitions": {
+      "annualGoal": "Given a transition cue (e.g., timer, verbal), the student will transition to the next activity appropriately with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will transition appropriately with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will transition appropriately with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will transition appropriately with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child moving from one activity to the next when asked, without refusal or disruption. We will work toward {{target}}% of the time (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    },
+    "self-regulation": {
+      "annualGoal": "Given challenging or frustrating situations, the student will use a taught strategy (e.g., deep breath, break request) and maintain composure with {{target}}% accuracy as measured by {{measurementLabel}} over {{timeframeLabel}}.",
+      "objectives": [
+        "By the first reporting period, the student will use a taught strategy and maintain composure with {{obj1}}% accuracy (from {{baseline}}% baseline) as measured by {{measurementLabel}}.",
+        "By the second reporting period, the student will use a taught strategy and maintain composure with {{obj2}}% accuracy as measured by {{measurementLabel}}.",
+        "By the end of the IEP year, the student will use a taught strategy and maintain composure with {{target}}% accuracy as measured by {{measurementLabel}}."
+      ],
+      "progressMonitoring": "Progress will be monitored {{progressFreq}} using {{measurementLabel}}. Data will be recorded and shared at reporting periods. Goal is considered met when the student achieves {{target}}% accuracy on at least 3 consecutive data points.",
+      "parentFriendly": "This goal focuses on your child using strategies to stay calm and in control when things are hard. We will work toward {{target}}% of the time (from {{baseline}}%) by the end of the year. Progress is checked {{progressFreq}}."
+    }
+  }
+}
